@@ -1,11 +1,11 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://human-macroscope.github.io/brand/lockup-on-dark.svg">
-    <img alt="Human Macroscope" src="https://human-macroscope.github.io/brand/lockup.svg" width="360">
-  </picture>
+  <a href="https://human-macroscope.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/org-banner-dark.png">
+      <img alt="Human Macroscope, a research project: see the person, then see the system." src="assets/org-banner-light.png" width="100%">
+    </picture>
+  </a>
 </p>
-
-<p align="center"><strong>See the person. Then see the system.</strong></p>
 
 Human Macroscope is a long-term interdisciplinary research project for studying
 humans and human collectives across scales: individuals, relationships,
@@ -24,6 +24,14 @@ settings, and genuinely useful.
   working term, quoted from the canonical glossary and explained in plain words
 - **[Field guide](https://human-macroscope.github.io/framework/)**: practical
   questions for teams, organizations, communities, and long-run change
+
+<p align="center">
+  <a href="https://human-macroscope.github.io/"><img alt="The website preview: a round lens shows one person at a table, with six distances from person to time." src="assets/site-home.png" width="760"></a>
+</p>
+
+<p align="center">
+  <a href="https://human-macroscope.github.io/encyclopedia/"><img alt="The encyclopedia: working terms grouped by distance, from person to time." src="assets/encyclopedia.png" width="760"></a>
+</p>
 
 The preview is unindexed and may change without notice.
 
